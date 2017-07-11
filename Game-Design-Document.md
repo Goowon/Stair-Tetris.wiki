@@ -88,7 +88,7 @@ _planing your game_
 * [goals for the week]
 * Day 1 is over. Worked on prototype and game design document
 * Day 2
-  * Design the Blocks first hopefully this day but spend Day 3 if you need to.
+  * Design the Blocks first hopefully this day but spend Day 3 if you need to. Finished Early. Half a day Left. 
 * Day 3
   * If you finished designing the blocks then work on the beginning set of steps and the player and being able to rotate the 
     blocks and drag and drop them. 
