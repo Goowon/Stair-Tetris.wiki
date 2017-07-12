@@ -90,8 +90,7 @@ _planing your game_
 * Day 2
   * Design the Blocks first hopefully this day but spend Day 3 if you need to. Finished Early. Half a day Left. 
 * Day 3
-  * If you finished designing the blocks then work on the beginning set of steps and the player and being able to rotate the 
-    blocks and drag and drop them. 
+  * If you finished designing the blocks then work on the beginning set of steps and the player and being able to rotate the blocks and drag and drop them. Maybe let them be able to rotate and remove blocks until the maybe 4 second timer goes down. If you want to reset the timer early there can be a button for that. Set a boolean so you can keep moving the block until timer goes down then it resets and you will create a block on next touch. 
   * Using the other half of the day figure out how to get the player to move and make them jump when they touch a new block. 
 * Day 4
   * Design the array to hold the list of blocks that are going to be used next and have them scroll as you use up the 
