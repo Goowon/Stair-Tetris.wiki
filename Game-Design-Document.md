@@ -20,15 +20,12 @@
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
 Place a block which is the first block in an array of blocks put in a grid in order to construct a staircase using the different types of blocks. This staircase will allow the player's avatar to continue moving up and if the staircase does not work then the player will fall off the screen and die. They will keep going until they die in order to get a high score. 
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
 There will be an array of blocks and you can use touch to rotate and drag blocks onto a grid and then let go to lock it into position if it is in a valid location. Every couple of seconds the staircase will go to the next location and the player will move onto the next step. There should be a sliding feature of the screen. 
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
 A typical level will look like a small premade staircase as the beginning and a bar on the right side of the map that tells you which blocks you will have to place next. Then you have an empty space to build your staircase. you can see the player on the leftmost step and they will slowly move to the next step. 
 
 [Back to top ^](#)
@@ -38,23 +35,19 @@ A typical level will look like a small premade staircase as the beginning and a 
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
 * There should be a main menu screen
 * There should be a scene for the actual gameplay. 
 
 #### Controls/Input
-[describe the control scheme used in the game]
-The controls will be a quick touch for rotation or drag and release for position locking. 
+The controls will be a touch for rotation or drag and release for position locking. 
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
-  * Piece Class?
-  * Game Scene
-  * Main menu 
+  * Piece Class that keeps track of different pieces and how they can change such as rotation.
+  * Game Scene that creates the logic for the game and all of the code connections.
+  * Main menu code connections and actions set for elements in the main menu screen.
   *
 * SKS
-  * [list SKS files you will need to create]
   * Main Menu
   * Game Scene
   * Piece
