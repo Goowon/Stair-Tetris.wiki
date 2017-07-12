@@ -102,7 +102,7 @@ _planing your game_
   * Finish off the day by implementing the dying and scoring mechanics. 
   * Using the other half of the day figure out how to get the player to move and make them jump when they touch a new block.
 * Day 5
-  * Finish all of the above my today. 
+  * Finish all of the above by today. 
   * If you're done work on the Tutorial
 
 #### Week 2
