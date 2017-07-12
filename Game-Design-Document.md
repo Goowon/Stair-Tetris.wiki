@@ -81,7 +81,9 @@ I need to create the different types of blocks to use and how they randomly spaw
 - This might take like half a day to a day to get all the dying functionality right. A screen needs to pop up to say that you died and all of the timers for the gameplay have to pause/stop.
 
 Tutorial which will only play on first startup where it will pause the game and darken but whatever you need to do will be lit up. 
-_ This is an additional feature and will be added during polish.
+- This is an additional feature and will be added during polish.
+
+Have Polish where the blocks look greyed out if they cannot be placed in that position and also a animation for when the blocks are going to move down and to the left such as a light up feature. 
 
 #### Week 1
 _planing your game_
@@ -90,12 +92,14 @@ _planing your game_
 * Day 2
   * Design the Blocks first hopefully this day but spend Day 3 if you need to. Finished Early. Half a day Left. 
 * Day 3
-  * If you finished designing the blocks then work on the beginning set of steps and the player and being able to rotate the blocks and drag and drop them. Maybe let them be able to rotate and remove blocks until the maybe 4 second timer goes down. If you want to reset the timer early there can be a button for that. Set a boolean so you can keep moving the block until timer goes down then it resets and you will create a block on next touch. 
-  * Using the other half of the day figure out how to get the player to move and make them jump when they touch a new block. 
+  * If you finished designing the blocks then work on the beginning set of steps and the player and being able to rotate the blocks and drag and drop them. Maybe let them be able to rotate and remove blocks until the maybe 4 second timer goes down. 
+ Then be able to spawn a new block. If you touch outside of the block then it'll make a new block. If you want to reset the timer early there can be a button for that. Set a boolean so you can keep moving the block until timer goes down then it resets and you will create a block on next touch. 
+  * Work out how the pieces get locked onto the grid. If you have time figure out how to scroll all of the blocks down and to the left.
 * Day 4
   * Design the array to hold the list of blocks that are going to be used next and have them scroll as you use up the 
     blocks.
   * Finish off the day by implementing the dying and scoring mechanics. 
+  * Using the other half of the day figure out how to get the player to move and make them jump when they touch a new block. 
 
 #### Week 2
 _finishing a playable build_
