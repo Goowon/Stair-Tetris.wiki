@@ -93,13 +93,17 @@ _planing your game_
   * Design the Blocks first hopefully this day but spend Day 3 if you need to. Finished Early. Half a day Left. 
 * Day 3
   * If you finished designing the blocks then work on the beginning set of steps and the player and being able to rotate the blocks and drag and drop them. Maybe let them be able to rotate and remove blocks until the maybe 4 second timer goes down. 
- Then be able to spawn a new block. If you touch outside of the block then it'll make a new block. If you want to reset the timer early there can be a button for that. Set a boolean so you can keep moving the block until timer goes down then it resets and you will create a block on next touch. 
-  * Work out how the pieces get locked onto the grid. If you have time figure out how to scroll all of the blocks down and to the left.
+ Then be able to spawn a new block. If you touch outside of the block then it'll make a new block and reset the timer. Set a boolean so you can keep moving the block until timer goes down then it resets and you will create a block on next touch. 
+  * Work out how the pieces get locked onto the grid. If you have time figure out how to scroll all of the blocks down and to the left. And also how to make sure that the blocks are not overlapping(what is valid). Probably wont finish this part until tomorrow.
 * Day 4
+  * Finish logic for valid move.
   * Design the array to hold the list of blocks that are going to be used next and have them scroll as you use up the 
     blocks.
   * Finish off the day by implementing the dying and scoring mechanics. 
-  * Using the other half of the day figure out how to get the player to move and make them jump when they touch a new block. 
+  * Using the other half of the day figure out how to get the player to move and make them jump when they touch a new block.
+* Day 5
+  * Finish all of the above my today. 
+  * If you're done work on the Tutorial
 
 #### Week 2
 _finishing a playable build_
