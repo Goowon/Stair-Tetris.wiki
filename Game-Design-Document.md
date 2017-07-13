@@ -46,7 +46,7 @@ The controls will be a touch for rotation or drag and release for position locki
   * Piece Class that keeps track of different pieces and how they can change such as rotation.
   * Game Scene that creates the logic for the game and all of the code connections.
   * Main menu code connections and actions set for elements in the main menu screen.
-  *
+  * Grid Class that keeps track of the position of the cells and putting the cells onto the grid and the scrolling of the pieces.
 * SKS
   * Main Menu
   * Game Scene
@@ -59,60 +59,57 @@ The controls will be a touch for rotation or drag and release for position locki
 ### MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
-Have all the fundamental mechanics using the touch and physics to cause the player to move and jump onto the next steps when they reach the rightmost part of their block. I also have to add the original blocks to the screen. This will be the staircase that you do not have to build. - Not completely sure how to do this so maybe a day?
+Have all the fundamental mechanics using the touch and physics to cause the player to move and jump onto the next steps when they reach the rightmost part of their block. I also have to add the original blocks to the screen. This will be the staircase that you do not have to build.
 
 The blocks need to be able to lock on as soon as you let go and if it is touching another surface. Need to have all of the buttons work and the screens to be able to change in between them. The screen has to properly scroll at specific times.
-- This will all take like half a day I think.
 
  The array in the top of the next blocks need to be showing what the next block to drop is. There could be a timer to tell you when the character will reach the next unit of measurement and when the floor will scroll down a unit.
-- This will take the other half of a day.
 
 I need to create the different types of blocks to use and how they randomly spawn.
-- This will probably take like a day maybe 2.
 
- If the player touches the bottom of the screen, they will die. The score will be updated as a point when the player climbs a level. 
-- This might take like half a day to a day to get all the dying functionality right. A screen needs to pop up to say that you died and all of the timers for the gameplay have to pause/stop.
+If the player touches the bottom of the screen, they will die. The score will be updated as a point when the player climbs a level. Get all the dying functionality right. A screen needs to pop up to say that you died and all of the timers for the gameplay have to pause/stop.
 
-Tutorial which will only play on first startup where it will pause the game and darken but whatever you need to do will be lit up. 
-- This is an additional feature and will be added during polish.
-
-Have Polish where the blocks look greyed out if they cannot be placed in that position and also a animation for when the blocks are going to move down and to the left such as a light up feature. 
 
 #### Week 1
 _planing your game_
-* [goals for the week]
-* Day 1 is over. Worked on prototype and game design document
-* Day 2
+* [Completed] Day 1 is over. Worked on prototype and game design document
+* [Completed] Day 2
   * Design the Blocks first hopefully this day but spend Day 3 if you need to. Finished Early. Half a day Left. 
-* Day 3
-  * If you finished designing the blocks then work on the beginning set of steps and the player and being able to rotate the blocks and drag and drop them. Maybe let them be able to rotate and remove blocks until the maybe 4 second timer goes down. 
- Then be able to spawn a new block. If you touch outside of the block then it'll make a new block and reset the timer. Set a boolean so you can keep moving the block until timer goes down then it resets and you will create a block on next touch. 
-  * Work out how the pieces get locked onto the grid. If you have time figure out how to scroll all of the blocks down and to the left. And also how to make sure that the blocks are not overlapping(what is valid). Probably wont finish this part until tomorrow.
+* [Completed] Day 3
+  * If you finished designing the blocks then work on the beginning set of steps and the player and being able to rotate the blocks and drag and drop them. Then be able to spawn a new block. Spawn a new block after the player sets down the block. If you cannot place the block in a certain position then you can still move it until it moves into a valid spot. If they touch outside of the grid area then the block will rotate. 
 * Day 4
-  * Finish logic for valid move.
-  * Design the array to hold the list of blocks that are going to be used next and have them scroll as you use up the 
-    blocks.
-  * Finish off the day by implementing the dying and scoring mechanics. 
-  * Using the other half of the day figure out how to get the player to move and make them jump when they touch a new block.
+  * Work out how the pieces get locked onto the grid. (3 hours)
+  * Figure out how to scroll all of the blocks down and to the left. (1 hour)
+  * How to make sure that the blocks are not overlapping(what is valid). (3 hours)
 * Day 5
-  * Finish all of the above by today. 
-  * If you're done work on the Tutorial
+  * Finish off valid move logic. (3 hours)
+  * Implement the dying and scoring mechanics. (30 mins)
+  * Design the array to hold the list of blocks that are going to be used next and have them scroll as you use up the 
+    blocks.(3 hours 30 mins)
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* Day 1
+  * Figure out how to get the player to move and make them jump when they touch a new block. (1 hour)
+  * Tutorial which will only play on first startup where it will pause the game and darken but whatever you need to do will be lit up. (2 hours?)
+  * Have Polish where the blocks look greyed out if they cannot be placed in that position and also a animation for when the blocks are going to move down and to the left such as a light up feature. (2 hours?)
+* Day 2
+  *
+* Day 3
+  *
+* Day 4 
+  *
+* Day 5 
+  * 
 
 #### Week 3
-* [goals for the week]
-
-#### Week 4
 * [goals for the week, should be finishing all core gameplay]
 
-#### Week 5
+#### Week 4
 _starting the polish_
 * [goals for the week]
 
-#### Week 6
+#### Week 5
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
