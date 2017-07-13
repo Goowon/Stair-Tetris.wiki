@@ -79,10 +79,10 @@ _planing your game_
   * If you finished designing the blocks then work on the beginning set of steps and the player and being able to rotate the blocks and drag and drop them. Then be able to spawn a new block. Spawn a new block after the player sets down the block. If you cannot place the block in a certain position then you can still move it until it moves into a valid spot. If they touch outside of the grid area then the block will rotate. 
 * Day 4
   * Work out how the pieces get locked onto the grid. (3 hours)
-  * Figure out how to scroll all of the blocks down and to the left. (1 hour)
-  * How to make sure that the blocks are not overlapping(what is valid). (3 hours)
+  * How to make sure that the blocks are not overlapping(what is valid). (4 hours)
 * Day 5
-  * Finish off valid move logic. (3 hours)
+  * Finish off valid move logic. (2 hours)
+  * Figure out how to scroll all of the blocks down and to the left. (1 hour)
   * Implement the dying and scoring mechanics. (30 mins)
   * Design the array to hold the list of blocks that are going to be used next and have them scroll as you use up the 
     blocks.(3 hours 30 mins)
