@@ -94,11 +94,11 @@ _finishing a playable build_
   * Tutorial which will only play on first startup where it will pause the game and darken but whatever you need to do will be lit up. (2 hours?)
   * Have Polish where the blocks look greyed out if they cannot be placed in that position and also a animation for when the blocks are going to move down and to the left such as a light up feature. (2 hours?)
 * Day 2
-  *
+  * 
 * Day 3
-  *
+  * 
 * Day 4 
-  *
+  * 
 * Day 5 
   * 
 
