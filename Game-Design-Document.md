@@ -83,23 +83,21 @@ _planing your game_
 * [Completed] Day 3
   * If you finished designing the blocks then work on the beginning set of steps and the player and being able to rotate the blocks and drag and drop them. Then be able to spawn a new block. Spawn a new block after the player sets down the block. If you cannot place the block in a certain position then you can still move it until it moves into a valid spot. If they touch outside of the grid area then the block will rotate. 
 * Day 4
-  * Work out how the pieces get locked onto the grid. (3 hours)
-  * How to make sure that the blocks are not overlapping(what is valid). (4 hours)
+  * Work out how the pieces get locked onto the grid. (7 hours)
 * Day 5
-  * Finish off valid move logic. (2 hours)
-  * Figure out how to scroll all of the blocks down and to the left. (1 hour)
-  * Implement the dying and scoring mechanics. (30 mins)
-  * Design the array to hold the list of blocks that are going to be used next and have them scroll as you use up the 
-    blocks.(3 hours 30 mins)
+  * How to make sure that the blocks are not overlapping(what is valid). (7 hours)
 
 #### Week 2
 _finishing a playable build_
 * Day 1
+  * Figure out how to scroll all of the blocks down and to the left. (1 hour)
+  * Implement the dying and scoring mechanics. (30 mins)
+  * Design the array to hold the list of blocks that are going to be used next and have them scroll as you use up the 
+    blocks.(3 hours 30 mins)
   * Figure out how to get the player to move and make them jump when they touch a new block. (1 hour)
+* Day 2
   * Tutorial which will only play on first startup where it will pause the game and darken but whatever you need to do will be lit up. (2 hours?)
   * Have Polish where the blocks look greyed out if they cannot be placed in that position and also a animation for when the blocks are going to move down and to the left such as a light up feature. (2 hours?)
-* Day 2
-  * 
 * Day 3
   * 
 * Day 4 
