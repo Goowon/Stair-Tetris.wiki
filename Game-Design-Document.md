@@ -47,10 +47,12 @@ The controls will be a touch for rotation or drag and release for position locki
   * Game Scene that creates the logic for the game and all of the code connections.
   * Main menu code connections and actions set for elements in the main menu screen.
   * Grid Class that keeps track of the position of the cells and putting the cells onto the grid and the scrolling of the pieces.
+  * Cell Class that makes basic cells that fill up the grid. 
 * SKS
   * Main Menu
   * Game Scene
   * Piece
+  * Cell
 
 [Back to top ^](#)
 
@@ -59,16 +61,19 @@ The controls will be a touch for rotation or drag and release for position locki
 ### MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
-Have all the fundamental mechanics using the touch and physics to cause the player to move and jump onto the next steps when they reach the rightmost part of their block. I also have to add the original blocks to the screen. This will be the staircase that you do not have to build.
+[Completed] I  have to add the original blocks to the screen. This will be the staircase that you do not have to build.
 
-The blocks need to be able to lock on as soon as you let go and if it is touching another surface. Need to have all of the buttons work and the screens to be able to change in between them. The screen has to properly scroll at specific times.
+The blocks need to be able to lock on as soon as you let go and if it is touching another surface. Need to have all of the buttons work and the screens to be able to change in between them.
 
- The array in the top of the next blocks need to be showing what the next block to drop is. There could be a timer to tell you when the character will reach the next unit of measurement and when the floor will scroll down a unit.
+The screen has to properly scroll at specific times.
 
-I need to create the different types of blocks to use and how they randomly spawn.
+[Completed] I need to create the different types of blocks to use and how they randomly spawn.
+
+Have all the fundamental mechanics using the touch and physics to cause the player to move and jump onto the next steps when they reach the rightmost part of their block.
 
 If the player touches the bottom of the screen, they will die. The score will be updated as a point when the player climbs a level. Get all the dying functionality right. A screen needs to pop up to say that you died and all of the timers for the gameplay have to pause/stop.
 
+The array in the top of the next blocks need to be showing what the next block to drop is. There could be a timer to tell you when the character will reach the next unit of measurement and when the floor will scroll down a unit.
 
 #### Week 1
 _planing your game_
