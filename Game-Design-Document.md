@@ -87,13 +87,13 @@ _planing your game_
   * ReDesign the Mechanics. (1 hour)
 * Day 5
   * Finish off the Mechanics. (2 hours)
-  * How to make sure that the blocks are not overlapping(blocks must not go over the edge and they must not be occupied already). (5 hours)
+  * How to make sure that the blocks are not overlapping(blocks must not go over the edge and they must not be occupied already). (2 hours)
+  * Figure out how to scroll all of the blocks down and to the left. (1 hour)
+  * Implement the dying and scoring mechanics. (30 mins)
 
 #### Week 2
 _finishing a playable build_
 * Day 1
-  * Figure out how to scroll all of the blocks down and to the left. (1 hour)
-  * Implement the dying and scoring mechanics. (30 mins)
   * Design the array to hold the list of blocks that are going to be used next and have them scroll as you use up the 
     blocks.(3 hours 30 mins)
   * Figure out how to get the player to move and make them jump when they touch a new block. (1 hour)
