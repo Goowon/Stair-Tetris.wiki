@@ -87,7 +87,7 @@ _planing your game_
   * ReDesign the Mechanics. (1 hour)
 * Day 5
   * Finish off the Mechanics. (2 hours)
-  * How to make sure that the blocks are not overlapping(blocks must not go over the edge and they must not be occupied already). (7 hours)
+  * How to make sure that the blocks are not overlapping(blocks must not go over the edge and they must not be occupied already). (5 hours)
 
 #### Week 2
 _finishing a playable build_
