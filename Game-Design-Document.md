@@ -94,7 +94,7 @@ _planing your game_
 #### Week 2
 _finishing a playable build_
 * Day 1
-  * Implement scoring and fix bug when placing blocks at the top (2 hours)
+  * [Completed] Implement scoring and fix bug when placing blocks at the top (2 hours)
   * Design the array to hold the list of blocks that are going to be used next and have them scroll as you use up the 
     blocks.(3 hours 30 mins)
 * Day 2
