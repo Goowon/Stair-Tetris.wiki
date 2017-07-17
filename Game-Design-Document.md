@@ -98,13 +98,15 @@ _finishing a playable build_
   * Design the array to hold the list of blocks that are going to be used next and have them scroll as you use up the 
     blocks.(3 hours 30 mins)
 * Day 2
-  * Tutorial which will only play on first startup where it will pause the game and darken but whatever you need to do will be lit up. (2 hours?)
-  * Have the blocks look greyed out if they cannot be placed in that position and also a animation for when the blocks are going to move down and to the left such as a light up feature. (2 hours?)
-* Day 3
   * When the player gets to the middle column, the game will pause and put them on the left side of the map again.(3 hours?)
   * Fix Valid block logic so that it needs at least 2 blocks under it in order to be placed. (2 hours)
-* Day 4 
-  * 
+* Day 3 
+  * Fix when the hero gets stuck if the block is two spaces high(2 hours)
+  * Tutorial which will only play on first startup where it will pause the game and darken but whatever you need to do will be lit up. (2 hours?)
+* Day 4
+  * Also the tutorial should have labels for what to do and when. Explaining the rules of the game.(2 hours)
+  * Create a main menu scene(1 hour)
+  * Create a settings scene(1 hour)
 * Day 5 
   * 
 
@@ -113,7 +115,10 @@ _finishing a playable build_
 
 #### Week 4
 _starting the polish_
-* [goals for the week]
+* Day 1
+  * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool. (3 hour)
+* Day 2
+  * Have the blocks look greyed out if they cannot be placed in that position and also a animation for when the blocks are going to move down and to the left such as a light up feature. (2 hours?)
 
 #### Week 5
 _submitting to the App Store_
