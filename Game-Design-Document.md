@@ -95,18 +95,16 @@ _planing your game_
 _finishing a playable build_
 * Day 1
   * [Completed] Implement scoring and fix bug when placing blocks at the top (2 hours)
-  * Design the array to hold the list of blocks that are going to be used next and have them scroll as you use up the 
-    blocks.(3 hours 30 mins)
-* Day 2
+  * [Completed] Design the array to hold the list of blocks that are going to be used next and have them scroll as you use up the blocks.(3 hours 30 mins)
   * When the player gets to the middle column, the game will pause and put them on the left side of the map again.(3 hours?)
-  * Fix Valid block logic so that it needs at least 2 blocks under it in order to be placed. (2 hours)
-* Day 3 
-  * Fix when the hero gets stuck if the block is two spaces high(2 hours)
-  * Tutorial which will only play on first startup where it will pause the game and darken but whatever you need to do will be lit up. (2 hours?)
-* Day 4
+* Day 2
+  * Fix Valid block logic so that it needs at least one block under it in order to be placed. (2 hours)
   * Also the tutorial should have labels for what to do and when. Explaining the rules of the game.(2 hours)
   * Create a main menu scene(1 hour)
   * Create a settings scene(1 hour)
+* Day 3 
+  * Tutorial which will only play on first startup where it will pause the game and darken but whatever you need to do will be lit up. (2 hours?)
+* Day 4
 * Day 5 
   * 
 
