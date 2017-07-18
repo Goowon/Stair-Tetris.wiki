@@ -102,9 +102,9 @@ _finishing a playable build_
   * [Completed] Fix Valid block logic so that it needs at least one block under it in order to be placed.(2 hours)
   * [Completed] Create a main menu scene(1 hour)
   * Create a settings scene(1 hour)
-  * Tutorial which will only play on first startup where it will pause the game and darken but whatever you need to do will be lit up. (2 hours?)
-  * Also the tutorial should have labels for what to do and when. Explaining the rules of the game.(2 hours)
-* Day 3 
+  * Build the scene for the different Game Mode (2 hours)
+* Day 3
+  * 
 * Day 4
 * Day 5 
   * 
@@ -115,6 +115,8 @@ _finishing a playable build_
 #### Week 4
 _starting the polish_
 * Day 1
+  * Tutorial which will only play on first startup where it will pause the game and darken but whatever you need to do will be lit up. (2 hours?)
+  * Also the tutorial should have labels for what to do and when. Explaining the rules of the game.(2 hours)
   * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool. (3 hour)
 * Day 2
   * Have the blocks look greyed out if they cannot be placed in that position and also a animation for when the blocks are going to move down and to the left such as a light up feature. (2 hours?)
