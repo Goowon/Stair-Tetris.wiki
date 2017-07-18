@@ -97,14 +97,14 @@ _finishing a playable build_
   * Implement scoring and fix bug when placing blocks at the top (2 hours)
   * Design the array to hold the list of blocks that are going to be used next and have them scroll as you use up the blocks.(3 hours 30 mins)
 * Day 2
-  * Make it so that it just scrolls and the player doesn't move horizontally.(2 hours)
-  * When the player gets to the middle column, the game will pause and put them on the left side of the map again.(3 hours?)
-  * Fix Valid block logic so that it needs at least one block under it in order to be placed. (2 hours)
-  * Also the tutorial should have labels for what to do and when. Explaining the rules of the game.(2 hours)
-  * Create a main menu scene(1 hour)
+  * [Completed] Make it so that it just scrolls and the player doesn't move horizontally.(2 hours)
+  * [No Longer Necessary] When the player gets to the middle column, the game will pause and put them on the left side of the map again.(3 hours?)
+  * [Completed] Fix Valid block logic so that it needs at least one block under it in order to be placed.(2 hours)
+  * [Completed] Create a main menu scene(1 hour)
   * Create a settings scene(1 hour)
-* Day 3 
   * Tutorial which will only play on first startup where it will pause the game and darken but whatever you need to do will be lit up. (2 hours?)
+  * Also the tutorial should have labels for what to do and when. Explaining the rules of the game.(2 hours)
+* Day 3 
 * Day 4
 * Day 5 
   * 
