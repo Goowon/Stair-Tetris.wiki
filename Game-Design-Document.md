@@ -102,7 +102,7 @@ _finishing a playable build_
   * [Completed] Fix Valid block logic so that it needs at least one block under it in order to be placed.(2 hours)
   * [Completed] Create a main menu scene(1 hour)
   * Create a settings scene(1 hour)
-  * Build the scene for the different Game Mode (2 hours)
+  * Make the screen scroll slowly constantly.(1 hours)
 * Day 3
   * 
 * Day 4
