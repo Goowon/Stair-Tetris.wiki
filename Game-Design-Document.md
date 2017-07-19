@@ -48,6 +48,7 @@ The controls will be a touch for rotation or drag and release for position locki
   * Main menu code connections and actions set for elements in the main menu screen.
   * Grid Class that keeps track of the position of the cells and putting the cells onto the grid and the scrolling of the pieces.
   * Cell Class that makes basic cells that fill up the grid. 
+  * ArrayNode Class that handles the array that holds the next pieces that the player must place.
 * SKS
   * Main Menu
   * Game Scene
