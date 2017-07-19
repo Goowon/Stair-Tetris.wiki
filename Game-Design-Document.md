@@ -102,14 +102,16 @@ _finishing a playable build_
   * [Completed] Fix Valid block logic so that it needs at least one block under it in order to be placed.(2 hours)
   * [Completed] Create a main menu scene(1 hour)
 * Day 3
-  * Create a settings scene(1 hour)
-  * Adjust the blocks so that they get placed in the correct position while the screen is sliding.(2 hours)
+  * Adjust the blocks so that they get placed in the correct position while the screen is sliding.(7 hours)
 * Day 4
+  * Think of a feature that will reward players for building the right side of the staircase. As of now the only reward you get is points for pieces placed. It also helps with being able to place any kind of blocks whenever you want. 
 * Day 5 
   * 
 
 #### Week 3
 * [goals for the week, should be finishing all core gameplay]
+* Day 1
+  * Create a settings scene(1 hour)
 
 #### Week 4
 _starting the polish_
