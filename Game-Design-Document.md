@@ -102,10 +102,13 @@ _finishing a playable build_
   * [No Longer Necessary] When the player gets to the middle column, the game will pause and put them on the left side of the map again.(3 hours?)
   * [Completed] Fix Valid block logic so that it needs at least one block under it in order to be placed.(2 hours)
   * [Completed] Create a main menu scene(1 hour)
-* Day 3
-  * Adjust the blocks so that they get placed in the correct position while the screen is sliding.(7 hours)
+* [Completed] Day 3
+  * [Completed] Adjust the blocks so that they get placed in the correct position while the screen is sliding.(7 hours)
 * Day 4
+  * Work with the Block Moving towards the left of the block and then jumping up and to the right to get to the next step.(3 hours)
   * Think of a feature that will reward players for building the right side of the staircase. As of now the only reward you get is points for pieces placed. It also helps with being able to place any kind of blocks whenever you want. 
+  * Have there be a spawned special block sometimes on the right side of the map that will allow the player to jump up and to the right. And you can save this move in order to use it jump toward the right side a bit so they can be on a higher block again. 
+  * Fix Block logic so that if there are cells that aren't touching the main staircase, they will be destroyed and disappear.
 * Day 5 
   * 
 
