@@ -105,12 +105,9 @@ _finishing a playable build_
 * [Completed] Day 3
   * [Completed] Adjust the blocks so that they get placed in the correct position while the screen is sliding.(7 hours)
 * Day 4
-  * Work with the Block Moving towards the left of the block and then jumping up and to the right to get to the next step.(3 hours)
-  * Think of a feature that will reward players for building the right side of the staircase. As of now the only reward you get is points for pieces placed. It also helps with being able to place any kind of blocks whenever you want. 
-  * Have there be a spawned special block sometimes on the right side of the map that will allow the player to jump up and to the right. And you can save this move in order to use it jump toward the right side a bit so they can be on a higher block again. 
-  * Fix Block logic so that if there are cells that aren't touching the main staircase, they will be destroyed and disappear.
+  * [Completed]Make the hero jump to the next block and keep the same position(7 hours).
 * Day 5 
-  * 
+  * Have there be a spawned special block sometimes on the right side of the map that will allow the player to jump up and to the right. And you can save this move in order to use it jump higher a bit so they can overcome two height blocks.(2 hours) 
 
 #### Week 3
 * [goals for the week, should be finishing all core gameplay]
