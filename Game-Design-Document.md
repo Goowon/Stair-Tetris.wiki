@@ -104,10 +104,10 @@ _finishing a playable build_
   * [Completed] Create a main menu scene(1 hour)
 * [Completed] Day 3
   * [Completed] Adjust the blocks so that they get placed in the correct position while the screen is sliding.(7 hours)
-* Day 4
+* [Completed] Day 4
   * [Completed]Make the hero jump to the next block and keep the same position(7 hours).
-* Day 5 
-  * Have there be a spawned special block sometimes on the right side of the map that will allow the player to jump up and to the right. And you can save this move in order to use it jump higher a bit so they can overcome two height blocks.(2 hours) 
+* [Completed] Day 5 
+  * [Completed] Have there be a spawned special block sometimes on the right side of the map that will allow the player to jump up and to the right. And you can save this move in order to use it jump higher a bit so they can overcome two height blocks.(2 hours) 
 
 #### Week 3
 * [goals for the week, should be finishing all core gameplay]
