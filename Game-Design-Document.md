@@ -110,9 +110,11 @@ _finishing a playable build_
   * [Completed] Have there be a spawned special block sometimes on the right side of the map that will allow the player to jump up and to the right. And you can save this move in order to use it jump higher a bit so they can overcome two height blocks.(2 hours) 
 
 #### Week 3
-* [goals for the week, should be finishing all core gameplay]
 * Day 1
-  * Create a settings scene(1 hour)
+  * Work on the jump of the character so that it will overcome 2 blocks and hit the right edge.(1 hour)
+  * Work on the logic for when the special block will appear.(2 hours)
+  * work on the tutorial.(4 hours)
+  * Create a settings scene.(1 hour)
 
 #### Week 4
 _starting the polish_
