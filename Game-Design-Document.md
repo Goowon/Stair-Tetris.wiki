@@ -112,7 +112,9 @@ _finishing a playable build_
 
 #### Week 3
 * Day 1
-  * Work on the tutorial.(4 hours)
+  * Work on Demonstrating Death.(2 hours)
+  * Work on Demonstrating Block Placement and Score.(3 hours)
+  * Work on Showing the array of blocks with animations.(2 hours)
 
 #### Week 4
 _starting the polish_
