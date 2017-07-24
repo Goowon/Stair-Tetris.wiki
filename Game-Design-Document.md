@@ -114,6 +114,8 @@ _finishing a playable build_
 * Day 1
   * Work on Demonstrating Death.(2 hours)
   * Work on Demonstrating Block Placement and Score.(3 hours)
+* Day 2
+  * Finish demonstrating block placement and score.(1 hour)
   * Work on Showing the array of blocks with animations.(2 hours)
 
 #### Week 4
