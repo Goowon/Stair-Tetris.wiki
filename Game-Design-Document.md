@@ -110,9 +110,7 @@ _finishing a playable build_
 
 #### Week 3
 * Day 1
-  * Work on the jump of the character so that it will overcome 2 blocks and hit the right edge.(1 hour)
-  * Work on the logic for when the special block will appear.(2 hours)
-  * work on the tutorial.(4 hours)
+  * Work on the tutorial.(4 hours)
   * Create a settings scene.(1 hour)
 
 #### Week 4
@@ -123,6 +121,8 @@ _starting the polish_
   * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool. (3 hour)
 * Day 2
   * Have the blocks look greyed out if they cannot be placed in that position and also a animation for when the blocks are going to move down and to the left such as a light up feature. (2 hours?)
+  * Work on the jump of the character so that it will overcome 2 blocks and hit the right edge.(1 hour)
+  * Work on the logic for when the special block will appear.(2 hours)
 
 #### Week 5
 _submitting to the App Store_
