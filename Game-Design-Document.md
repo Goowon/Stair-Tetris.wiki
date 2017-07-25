@@ -117,6 +117,7 @@ _finishing a playable build_
 * Day 2
   * Finish demonstrating block placement and score.(1 hour)
   * Work on Showing the array of blocks with animations.(2 hours)
+  * Demonstrate The rotate Area(1 hour).
 
 #### Week 4
 _starting the polish_
