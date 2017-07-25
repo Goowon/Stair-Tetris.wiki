@@ -111,13 +111,17 @@ _finishing a playable build_
   * [Completed] Have there be a spawned special block sometimes on the right side of the map that will allow the player to jump up and to the right. And you can save this move in order to use it jump higher a bit so they can overcome two height blocks.(2 hours) 
 
 #### Week 3
-* Day 1
+* [Completed] Day 1
   * Work on Demonstrating Death.(2 hours)
   * Work on Demonstrating Block Placement and Score.(3 hours)
 * Day 2
   * Finish demonstrating block placement and score.(1 hour)
   * Work on Showing the array of blocks with animations.(2 hours)
-  * Demonstrate The rotate Area(1 hour).
+  * Demonstrate The rotate Area.(1 hour)
+* Day 3
+  * Maybe figure out a way to remove a block thats already placed.(3 hours)
+  *
+
 
 #### Week 4
 _starting the polish_
