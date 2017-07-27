@@ -114,13 +114,18 @@ _finishing a playable build_
 * [Completed] Day 1
   * Work on Demonstrating Death.(2 hours)
   * Work on Demonstrating Block Placement and Score.(3 hours)
-* Day 2
+* [Completed] Day 2
   * Finish demonstrating block placement and score.(1 hour)
   * Work on Showing the array of blocks with animations.(2 hours)
   * Demonstrate The rotate Area.(1 hour)
-* Day 3
-  * Maybe figure out a way to remove a block thats already placed.(3 hours)
-  *
+* [Completed] Day 3
+  * Change the Rotate function to be just a second tap while already holding the screen.(2 hours)
+  * Change the tutorial for the rotate function.(1 hour)
+  * Add the rotating and touch gestures to the tutorial.(2 hours)
+  * Add the cleared filled row method and add the double jump mechanic.(2 hours)
+* Day 4
+  * Add the tutorial for the double jump mechanic.(2 hours)
+  * 
 
 
 #### Week 4
