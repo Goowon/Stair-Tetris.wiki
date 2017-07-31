@@ -131,14 +131,20 @@ _finishing a playable build_
   * Add Interstitial after 1/10 of every game.
 
 #### Week 4
-* Day 1
+* [Completed] Day 1
   * [Completed] Fix up the tutorial(3 hours)
   * [Completed] Design the blocks(2 hours).
   * [Completed] Have the blocks look lit up if they can be placed in that position(2 hours?)
 * Day 2
+  * Design the logo(1 hour).
+  * Be Able to Buy out of ads.(2 hours)
+* Day 3
   * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool.(3 hour)
   * Create a settings scene.(1 hour)
-  * Design the logo(1 hour).
+* Day 4
+  *
+* Day 5 
+  *
 
 #### Week 5
 _submitting to the App Store_
