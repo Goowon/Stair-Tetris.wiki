@@ -45,7 +45,8 @@ The controls will be a touch for rotation or drag and release for position locki
   * Piece Class that keeps track of different pieces and how they can change such as rotation.
   * Game Scene that creates the logic for the game and all of the code connections.
   * Main menu code connections and actions set for elements in the main menu screen.
-  * Grid Class that keeps track of the position of the cells and putting the cells onto the grid and the scrolling of the pieces.
+  * Grid Class that keeps track of the position of the cells and putting the cells onto the grid and the scrolling of the 
+pieces.
   * Cell Class that makes basic cells that fill up the grid. 
   * ArrayNode Class that handles the array that holds the next pieces that the player must place.
   * Tutorial Class
@@ -123,22 +124,21 @@ _finishing a playable build_
   * Change the tutorial for the rotate function.(1 hour)
   * Add the rotating and touch gestures to the tutorial.(2 hours)
   * Add the cleared filled row method and add the double jump mechanic.(2 hours)
-* Day 4
+* [Completed] Day 4
   * Add the tutorial for the double jump mechanic.(2 hours)
-  * 
-
+* [Completed] Day 5
+  * Add Banner advert on main Menu.
+  * Add Interstitial after 1/10 of every game.
 
 #### Week 4
-_starting the polish_
 * Day 1
-  * Tutorial which will only play on first startup where it will pause the game and darken but whatever you need to do will be lit up. (2 hours?)
-  * Also the tutorial should have labels for what to do and when. Explaining the rules of the game.(2 hours)
-  * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool. (3 hour)
+  * Fix up the tutorial(3 hours)
+  * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool.(3 hour)
+  * Design the blocks(1 hour).
 * Day 2
   * Create a settings scene.(1 hour)
-  * Have the blocks look greyed out if they cannot be placed in that position and also a animation for when the blocks are going to move down and to the left such as a light up feature. (2 hours?)
-  * Work on the jump of the character so that it will overcome 2 blocks and hit the right edge.(1 hour)
-  * Work on the logic for when the special block will appear.(2 hours)
+  * [Completed] Have the blocks look lit up if they can be placed in that position(2 hours?)
+  * Design the logo(1 hour).
 
 #### Week 5
 _submitting to the App Store_
