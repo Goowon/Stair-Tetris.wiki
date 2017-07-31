@@ -133,11 +133,11 @@ _finishing a playable build_
 #### Week 4
 * Day 1
   * [Completed] Fix up the tutorial(3 hours)
-  * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool.(3 hour)
-  * Design the blocks(1 hour).
-* Day 2
-  * Create a settings scene.(1 hour)
+  * [Completed] Design the blocks(2 hours).
   * [Completed] Have the blocks look lit up if they can be placed in that position(2 hours?)
+* Day 2
+  * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool.(3 hour)
+  * Create a settings scene.(1 hour)
   * Design the logo(1 hour).
 
 #### Week 5
