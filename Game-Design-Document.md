@@ -143,6 +143,7 @@ _finishing a playable build_
 * Day 3
   * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool.(3 hour)
   * Create a settings scene.(1 hour)
+  * Allow people to put their own music on while they play(2 hours).
 * Day 4
   *
 * Day 5 
