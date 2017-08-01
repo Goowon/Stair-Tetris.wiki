@@ -137,12 +137,12 @@ _finishing a playable build_
   * [Completed] Have the blocks look lit up if they can be placed in that position(2 hours?)
 * Day 2
   * Design the logo(1 hour).
-  * Be Able to Buy out of ads.(2 hours)
-  * Design the block background(3 hours)
-  * Design the Buttons(2 hours)
+  * [Completed] Be Able to Buy out of ads.(2 hours)
+  * [Completed] Design the block background(3 hours)
 * Day 3
+  * Design the Buttons(2 hours)
   * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool.(3 hour)
-  * Create a settings scene.(1 hour)
+  * [Completed] Create a settings scene.(1 hour)
   * Allow people to put their own music on while they play(2 hours).
 * Day 4
   *
