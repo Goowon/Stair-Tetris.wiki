@@ -142,12 +142,12 @@ _finishing a playable build_
   * [Completed] Be Able to Buy out of ads.(2 hours)
   * [Completed] Design the block background(3 hours)
 * Day 3
+  * [Completed] Create a settings scene.(1 hour)
+  * Connect In-App Purchases with Apple.(5 hours)
+* Day 4
   * Design the Buttons(2 hours)
   * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool.(3 hour)
-  * [Completed] Create a settings scene.(1 hour)
   * Allow people to put their own music on while they play(2 hours).
-* Day 4
-  *
 * Day 5 
   *
 
