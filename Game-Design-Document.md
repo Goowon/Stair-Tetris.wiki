@@ -50,12 +50,14 @@ pieces.
   * Cell Class that makes basic cells that fill up the grid. 
   * ArrayNode Class that handles the array that holds the next pieces that the player must place.
   * Tutorial Class
+  * Settings
 * SKS
   * Main Menu
   * Game Scene
   * Piece
   * Cell
   * Tutorial
+  * Settings
 
 [Back to top ^](#)
 
