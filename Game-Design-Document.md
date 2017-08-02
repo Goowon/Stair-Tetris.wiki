@@ -137,8 +137,7 @@ _finishing a playable build_
   * [Completed] Fix up the tutorial(3 hours)
   * [Completed] Design the blocks(2 hours).
   * [Completed] Have the blocks look lit up if they can be placed in that position(2 hours?)
-* Day 2
-  * Design the logo(1 hour).
+* [Completed] Day 2
   * [Completed] Be Able to Buy out of ads.(2 hours)
   * [Completed] Design the block background(3 hours)
 * [Completed] Day 3
@@ -147,6 +146,7 @@ _finishing a playable build_
   * [Completed] Design the Icon/Logo(2 hours).
 * Day 4
   * Connect In-App Purchases with Apple.(5 hours)
+  * Design the Menus(2 hours).
   * Design the Buttons(2 hours)
   * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool.(3 hour)
   * Allow people to put their own music on while they play(2 hours).
