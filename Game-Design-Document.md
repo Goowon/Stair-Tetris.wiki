@@ -150,6 +150,7 @@ _finishing a playable build_
   * [Completed] Allow people to put their own music on while they play(1 hour).
   * [Completed] Allow people to turn off the ingame Sound if they want(1 hours).
 * Day 5 
+  * Add an animation that tells you when you have a double jump(1 hour).
   * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool.(10 hour)
   * If they're hit by the explosion they get sent flying off the map.(3 hours).
 
