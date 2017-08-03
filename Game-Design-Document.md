@@ -145,13 +145,13 @@ _finishing a playable build_
   * [Completed] Design the Hero(2 hours).
   * [Completed] Design the Icon/Logo(2 hours).
 * Day 4
-  * Connect In-App Purchases with Apple.(5 hours)
-  * Design the Menus(2 hours).
-  * Design the Buttons(2 hours)
-  * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool.(3 hour)
-  * Allow people to put their own music on while they play(2 hours).
+  * Design the Menus(2.5 hours).
+  * Design the Buttons(1.5 hours)
+  * [Completed] Allow people to put their own music on while they play(1 hour).
+  * [Completed] Allow people to turn off the ingame Sound if they want(1 hours).
 * Day 5 
-  *
+  * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool.(10 hour)
+  * If they're hit by the explosion they get sent flying off the map.(3 hours).
 
 #### Week 5
 _submitting to the App Store_
