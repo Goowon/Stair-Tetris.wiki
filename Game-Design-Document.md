@@ -144,10 +144,10 @@ _finishing a playable build_
   * [Completed] Create a settings scene.(1 hour)
   * [Completed] Design the Hero(2 hours).
   * [Completed] Design the Icon/Logo(2 hours).
-* Day 4
+* [Completed] Day 4
   * [Completed] Design the new arrayNode and have it scroll.
   * [Completed] Allow people to put their own music on while they play(1 hour).
-  * [Completed] Allow people to turn off the ingame Sound if they want(1 hours).
+  * [Completed] Allow people to turn off the in-game Sound if they want(1 hours).
 * Day 5 
   * Fix the Bug In tutorial (1 hour).
   * Design the Menus(2.5 hours).
