@@ -148,16 +148,24 @@ _finishing a playable build_
   * [Completed] Design the new arrayNode and have it scroll.
   * [Completed] Allow people to put their own music on while they play(1 hour).
   * [Completed] Allow people to turn off the in-game Sound if they want(1 hours).
-* Day 5 
-  * Fix the Bug In tutorial (1 hour).
-  * Design the Menus(2.5 hours).
-  * Design the Buttons(1.5 hours)
-  * Add an animation that tells you when you have a double jump(1 hour).
-  * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool.(10 hour)
-  * If they're hit by the explosion they get sent flying off the map.(3 hours).
+* [Completed] Day 5 
+  * [Completed] Did something
 
 #### Week 5
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Day 1
+  * [Completed] Fix the Bug In tutorial (1 hour).
+  * Design the Menus(2.5 hours).
+  * [Completed] Design the Buttons(1.5 hours)
+  * Add an animation that tells you when you have a double jump(1 hour).
+* Day 2
+  * Make it so that the ads that get shown are correct.(2 hours).
+  * Submit to App Store(5 hours).
+* Day 3
+  * Add an explosion to the blocks that disappear in the bottom. Make it coincide with the player jumping it will make it cool.(10 hour)
+  * If they're hit by the explosion they get sent flying off the map.(3 hours).
+* Day 4 & 5
+  * Work on apps track and do Makestagram
+  
+
 
 [Back to top ^](#)
