@@ -152,12 +152,12 @@ _finishing a playable build_
   * [Completed] Did something
 
 #### Week 5
-* Day 1
-  * [Completed] Fix the Bug In tutorial (1 hour).
-  * Design the Menus(2.5 hours).
-  * [Completed] Design the Buttons(1.5 hours)
-  * Add an animation that tells you when you have a double jump(1 hour).
-* Day 2
+* [Completed] Day 1
+  * [Completed] Fix the Bug In tutorial (1.5 hour).
+  * [Completed] Design the Menus(2.5 hours).
+  * [Completed] Design the Buttons(2 hours)
+  * [Completed] Add an animation that tells you when you have a double jump(1 hour).
+* Day 2 
   * Make it so that the ads that get shown are correct.(2 hours).
   * Submit to App Store(5 hours).
 * Day 3
